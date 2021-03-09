@@ -1,13 +1,13 @@
 
 Somos el equipo de trabajo **INT DE ING** de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-Samuel Lozano Juárez @SamuelLozanoJuarez <br>
-  Alberto Benavente Garcia @abg0043
-  Andrés Gómez Martínez @Andres-Gm
-  Víctor Barcina Muñoz @VictorBarcina
-  Álvaro Moreno Palmero @AlvaroMore
-  Ignacio González Arnaiz @Ignacio15k4
-  David Santamaría Santamaría @DavidSantamaria05
+Samuel Lozano Juárez <@SamuelLozanoJuarez> <br>
+Alberto Benavente Garcia <@abg0043> <br>
+Andrés Gómez Martínez @Andres-Gm <br>
+Víctor Barcina Muñoz @VictorBarcina <br>
+Álvaro Moreno Palmero @AlvaroMore <br>
+Ignacio González Arnaiz @Ignacio15k4 <br>
+David Santamaría Santamaría @DavidSantamaria05 <br>
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
