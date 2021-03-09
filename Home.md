@@ -1,8 +1,8 @@
 
 Somos el equipo de trabajo **INT DE ING** de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-Samuel Lozano Juárez <@SamuelLozanoJuarez> <br>
-Alberto Benavente Garcia <@abg0043> <br>
+Samuel Lozano Juárez @SamuelLozanoJuarez <br>
+Alberto Benavente Garcia @abg0043 <br>
 Andrés Gómez Martínez @Andres-Gm <br>
 Víctor Barcina Muñoz @VictorBarcina <br>
 Álvaro Moreno Palmero @AlvaroMore <br>
