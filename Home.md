@@ -1,5 +1,5 @@
 
-Somos el equipo de trabajo **INT DE ING** de la Universidad de Burgos del Grado de Ingeniería de la Salud
+Somos el equipo de trabajo **int(DE ING)** de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
 Samuel Lozano Juárez @SamuelLozanoJuarez <br>
 Alberto Benavente Garcia @abg0043 <br>
