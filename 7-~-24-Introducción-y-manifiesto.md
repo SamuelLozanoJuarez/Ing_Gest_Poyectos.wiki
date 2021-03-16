@@ -2,7 +2,7 @@
 No superar 300 palabras
 
 # Glosario de términos
-##SCRUM## Modelo de desarrollo de software en el que el proyecto se deja en manos del equipo Scrum ya que están mejor capacitados para resolver los problemas que se les presenten
+**SCRUM** Modelo de desarrollo de software en el que el proyecto se deja en manos del equipo Scrum ya que están mejor capacitados para resolver los problemas que se les presenten
 
 Scrum se basa en un equipo multifuncional y autoorganizado. El equipo de scrum se autoorganiza en el sentido de que no hay un líder general del equipo que decida qué persona hará qué tarea o cómo se resolverá un problema. Esos son temas que decide el equipo en su conjunto.
 
