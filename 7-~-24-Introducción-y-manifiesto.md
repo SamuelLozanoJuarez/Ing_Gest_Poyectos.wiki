@@ -13,7 +13,23 @@ No superar 300 palabras
 **LAS HERRAMIENTAS CASE:**  diversas aplicaciones informáticas o programas informáticos destinadas a aumentar el balance en el desarrollo de software reduciendo el costo de estas en términos de tiempo y de dinero.
 
 **XP:** modelo de desarrollo de software deseñado para entregar el software que los clientes necesitan en el momento en que lo necesitan. XP alienta a los desarrolladores a responder a los requerimientos cambiantes de los clientes, aún en fases tardías del ciclo de vida del desarrollo.
-CRISP: proporciona una descripción normalizada del ciclo de vida de un proyecto estándar de análisis de datos, de forma análoga a como se hace en la ingeniería del software con los modelos de ciclo de vida de desarrollo de software. El modelo CRISP-DM cubre las fases de un proyecto, sus tareas respectivas, y las relaciones entre estas tareas. En este nivel de descripción no es posible identificar todas las relaciones; las relaciones podrían existir entre cualquier tarea según los objetivos, el contexto, y el interés del usuario sobre los datos.
+
+**CRISP:** proporciona una descripción normalizada del ciclo de vida de un proyecto estándar de análisis de datos, de forma análoga a como se hace en la ingeniería del software con los modelos de ciclo de vida de desarrollo de software. El modelo CRISP-DM cubre las fases de un proyecto, sus tareas respectivas, y las relaciones entre estas tareas. En este nivel de descripción no es posible identificar todas las relaciones; las relaciones podrían existir entre cualquier tarea según los objetivos, el contexto, y el interés del usuario sobre los datos.
+
+**DESARROLADOR:** Un desarrollador es un arquitecto de software, se encargan de que una aplicación, web sea segura, funcione correctamente, que soporte el paso del tiempo, que sea fácilmente modificable y adaptable. Es decir, un desarrollador se dedica a la implementación del software. 
+
+**ITERACIÓN:** consiste en la repetición de un proceso hasta llegar al objetivo deseado. 
+
+**SOFTWARE:** conjunto de programas que recorren el hardware (parte física del ordenador), lo que permite a la máquina la realización de determinadas tareas. 
+
+**TRABAJO SECUENCIAL:** es una forma de trabajo encargado de dividir este mismo en fases, las cuales van comenzando una vez terminada la fase anterior. 
+
+**TIMEBOXING:**  consiste en la división del trabajo en Sprints, que tienen una duración fija y constante, es decir, consiste en asignar un tiempo fijo y determinado a las tareas planificadas. 
+
+**TRABAJO CONCURRENTE:** forma de trabajo en el que las diferentes fases se solapan en el tiempo. 
+
+**SPRINT:** es el núcleo de scrum. Un Sprint consiste en el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. Tienen duración fija y constante. 
+
 
 
 # Diagrama conceptual
