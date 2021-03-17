@@ -1,17 +1,17 @@
 # Resumen de contenidos
-**La gestión ágil**
+**LA GESTION AGIL**
 
 Surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se estaba quedando atrás en comparación a los productos que se fabrican hoy en día.
 
-**Ingeniería del software**
+**INGENIERIA DE SOFTWARE**
 * Ingeniería de procesos
 * Gestión predictiva
 
-**El Manifiesto Ágil**
+**EL MANIFIESTO AGIL**
 
 Descubrimiento de mejores métodos de para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
 
-**Los 12 principios del Manifiesto Ágil**
+**LOS 12 PRINCIPIOS DEL MANIFIESTO AGIL**
 
 * 	Satisfacer al cliente.
 * 	Requisitos cambiantes.
@@ -27,11 +27,11 @@ Descubrimiento de mejores métodos de para desarrollar software con los que se v
 * 	Equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
 
 
-**Origen del Scrum**
+**ORIGEN DEL SCRUM**
 
 Su forma de trabajo en equipos autoorganizados es como el avance en formación de los jugadores de rugby, de ahí el término.
 
-**Desmontando la gestión de proyectos**
+**DESMONTANDO LA GESTION DE PROYECTOS**
 
 1. Desarrollo:
 
@@ -45,15 +45,15 @@ El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior
 
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
 
-**Ingeniería secuencial**
+**INGENIERIA SECUENCIAL**
 
 Tiene como objetivo ofrecer resultados predecibles.
 
-**Gestión evolutiva: ingeniería concurrente y agilidad**
+**GESTION EVOLUTIVA: INGENIERIA CONCURRENTE Y AGILIDAD**
 
 La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
 
-**Diferenciando las prácticas de los principios y valores scrum**
+**DIFERENCIANDO LAS PRACTICAS DE LOS PRINCIPIOS Y VALORES SCRUM**
 
 Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más allá.
 
