@@ -1,15 +1,15 @@
 # Resumen de contenidos
-La gestión ágil
+**La gestión ágil**
 Surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se estaba quedando atrás en comparación a los productos que se fabrican hoy en día.
 
-Ingeniería del software
+**Ingeniería del software**
 * Ingeniería de procesos
 * Gestión predictiva
 
-El Manifiesto Ágil
+**El Manifiesto Ágil**
 Descubrimiento de mejores métodos de para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
 
-Los 12 principios del Manifiesto Ágil
+**Los 12 principios del Manifiesto Ágil**
 •	Satisfacer al cliente.
 •	Requisitos cambiantes.
 •	Entregar con frecuencia software que funcione.
@@ -24,22 +24,21 @@ Los 12 principios del Manifiesto Ágil
 •	Equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
 
 
-Origen del Scrum
+**Origen del Scrum**
 Su forma de trabajo en equipos autoorganizados es como el avance en formación de los jugadores de rugby, de ahí el término.
-Desmontando la gestión de proyectos
+**Desmontando la gestión de proyectos**
 1.	Desarrollo:
 El desarrollo puede darse de forma completa (la descripción de lo que se desea esta completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
 2.	Trabajo
 El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
 3.	Conocimiento
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
-Ingeniería secuencial
+**Ingeniería secuencial**
 Tiene como objetivo ofrecer resultados predecibles.
 Gestión evolutiva: ingeniería concurrente y agilidad
 La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
 Diferenciando las prácticas de los principios y valores scrum
 Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más allá.
-
 
 # Glosario de términos
 **SCRUM:** modelo de desarrollo de software en el que el proyecto se deja en manos del equipo Scrum ya que están mejor capacitados para resolver los problemas que se les presenten. Scrum se basa en un equipo multifuncional y autoorganizado. El equipo de scrum se autoorganiza en el sentido de que no hay un líder general del equipo que decida qué persona hará qué tarea o cómo se resolverá un problema. Esos son temas que decide el equipo en su conjunto.
