@@ -93,6 +93,13 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 # Preguntas de comprensión
 
+-- **¿Qué es el Manifiesto Ágil?** <br>
+
+> Es un documento que reúne cuatro postulados en los que se basan los métodos ágiles. 
+> Estos postulados determinan una mayor importancia a los individuos y su interacción, el software que funciona, la colaboración con el cliente y la > respuesta al cambio restándole importancia a los procesos y herramientas, el exceso de documentación, la negociación y el seguir un plan.
+
+
+
 **¿Por qué surgieron los métodos agiles?** <br>
 Los métodos agiles surgieron debido a que algunos programadores estaban en contra de los modelos de producción basadas en procesos, que seguían una metodología formal, la cual consideraban muy pesada ya que tenía carácter normativo y una fuerte dependencia a las planificaciones detalladas previas al desarrollo.
 
@@ -101,3 +108,4 @@ Las principales características del Scrum son que usa un desarrollo incremental
 
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+***
