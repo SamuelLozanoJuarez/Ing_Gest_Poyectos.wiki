@@ -43,9 +43,13 @@ El conocimiento puede estar en los procesos (explicito) o en las personas (táci
 **Ingeniería secuencial**
 
 Tiene como objetivo ofrecer resultados predecibles.
-Gestión evolutiva: ingeniería concurrente y agilidad
+
+**Gestión evolutiva: ingeniería concurrente y agilidad**
+
 La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
-Diferenciando las prácticas de los principios y valores scrum
+
+**Diferenciando las prácticas de los principios y valores scrum**
+
 Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más allá.
 
 # Glosario de términos
