@@ -30,6 +30,7 @@ Descubrimiento de mejores métodos de para desarrollar software con los que se v
 **Origen del Scrum**
 
 Su forma de trabajo en equipos autoorganizados es como el avance en formación de los jugadores de rugby, de ahí el término.
+
 **Desmontando la gestión de proyectos**
 
 1. Desarrollo:
@@ -38,6 +39,7 @@ El desarrollo puede darse de forma completa (la descripción de lo que se desea 
 El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
 4. Conocimiento
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
+
 **Ingeniería secuencial**
 
 Tiene como objetivo ofrecer resultados predecibles.
