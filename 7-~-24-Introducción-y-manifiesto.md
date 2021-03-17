@@ -1,5 +1,6 @@
 # Resumen de contenidos
 **La gestión ágil**
+
 Surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se estaba quedando atrás en comparación a los productos que se fabrican hoy en día.
 
 **Ingeniería del software**
