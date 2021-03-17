@@ -41,7 +41,7 @@ El desarrollo puede darse de forma completa (la descripción de lo que se desea 
 
 El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
 
-4. Conocimiento
+3. Conocimiento
 
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
 
