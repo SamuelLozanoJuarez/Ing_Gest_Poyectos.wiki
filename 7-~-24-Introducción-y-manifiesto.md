@@ -8,33 +8,38 @@ Surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se e
 * Gestión predictiva
 
 **El Manifiesto Ágil**
+
 Descubrimiento de mejores métodos de para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
 
 **Los 12 principios del Manifiesto Ágil**
-•	Satisfacer al cliente.
-•	Requisitos cambiantes.
-•	Entregar con frecuencia software que funcione.
-•	Personal debe trabajar junto.
-•	Individuos motivados.
-•	Conversación cara a cara.
-•	Software que funcione, principal medida del progreso.
-•	Procesos ágiles.
-•	Atención continua.
-•	Simplicidad.
-•	Equipos autoorganizados.
-•	Equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
+
+* 	Satisfacer al cliente.
+* 	Requisitos cambiantes.
+* 	Entregar con frecuencia software que funcione.
+* 	Personal debe trabajar junto.
+* 	Individuos motivados.
+* 	Conversación cara a cara.
+* 	Software que funcione, principal medida del progreso.
+* 	Procesos ágiles.
+* 	Atención continua.
+* 	Simplicidad.
+* 	Equipos autoorganizados.
+* 	Equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
 
 
 **Origen del Scrum**
+
 Su forma de trabajo en equipos autoorganizados es como el avance en formación de los jugadores de rugby, de ahí el término.
 **Desmontando la gestión de proyectos**
-1.	Desarrollo:
+
+1. Desarrollo:
 El desarrollo puede darse de forma completa (la descripción de lo que se desea esta completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
-2.	Trabajo
+2. Trabajo
 El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
-3.	Conocimiento
+4. Conocimiento
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
 **Ingeniería secuencial**
+
 Tiene como objetivo ofrecer resultados predecibles.
 Gestión evolutiva: ingeniería concurrente y agilidad
 La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
