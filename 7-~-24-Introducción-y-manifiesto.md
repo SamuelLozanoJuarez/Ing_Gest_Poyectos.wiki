@@ -92,6 +92,12 @@ Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se a
 Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 # Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
+
+**¿Por qué surgieron los métodos agiles?**
+Los métodos agiles surgieron debido a que algunos programadores estaban en contra de los modelos de producción basadas en procesos, que seguían una metodología formal, la cual consideraban muy pesada ya que tenía carácter normativo y una fuerte dependencia a las planificaciones detalladas previas al desarrollo.
+
+**¿Qué características cumple el método scrum?**
+Las principales características del Scrum son que usa un desarrollo incremental mediante hitos en los que se pueden solapar diferentes fases de desarrollo del proceso. Estas tareas se basan sobre todo en el conocimiento y creatividad de sus integrantes, los cuales forman equipos autónomos que se autogestionan y comparten su conocimiento
+
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
