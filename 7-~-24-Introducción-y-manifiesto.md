@@ -34,10 +34,15 @@ Su forma de trabajo en equipos autoorganizados es como el avance en formación d
 **Desmontando la gestión de proyectos**
 
 1. Desarrollo:
+
 El desarrollo puede darse de forma completa (la descripción de lo que se desea esta completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
+
 2. Trabajo
+
 El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior) o concurrente (solapar las fases).
+
 4. Conocimiento
+
 El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
 
 **Ingeniería secuencial**
