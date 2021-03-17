@@ -93,19 +93,24 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 # Preguntas de comprensión
 
--- **¿Qué es el Manifiesto Ágil?** <br>
+* **¿Qué es el Manifiesto Ágil?** <br>
 
 > Es un documento que reúne cuatro postulados en los que se basan los métodos ágiles. 
 > Estos postulados determinan una mayor importancia a los individuos y su interacción, el software que funciona, la colaboración con el cliente y la > respuesta al cambio restándole importancia a los procesos y herramientas, el exceso de documentación, la negociación y el seguir un plan.
 
 
 
-**¿Por qué surgieron los métodos agiles?** <br>
-Los métodos agiles surgieron debido a que algunos programadores estaban en contra de los modelos de producción basadas en procesos, que seguían una metodología formal, la cual consideraban muy pesada ya que tenía carácter normativo y una fuerte dependencia a las planificaciones detalladas previas al desarrollo.
+* **¿Por qué surgieron los métodos agiles?** <br>
 
-**¿Qué características cumple el método scrum?**<br>
-Las principales características del Scrum son que usa un desarrollo incremental mediante hitos en los que se pueden solapar diferentes fases de desarrollo del proceso. Estas tareas se basan sobre todo en el conocimiento y creatividad de sus integrantes, los cuales forman equipos autónomos que se autogestionan y comparten su conocimiento
+> Los métodos agiles surgieron debido a que algunos programadores estaban en contra de los modelos de producción basadas en procesos, que seguían una metodología formal, la cual consideraban muy pesada ya que tenía carácter normativo y una fuerte dependencia a las planificaciones detalladas previas al desarrollo.
 
+* **¿Qué características cumple el método scrum?**<br>
+
+> Las principales características del Scrum son que usa un desarrollo incremental mediante hitos en los que se pueden solapar diferentes fases de desarrollo del proceso. Estas tareas se basan sobre todo en el conocimiento y creatividad de sus integrantes, los cuales forman equipos autónomos que se autogestionan y comparten su conocimiento
+
+* **¿Qué hace diferentes a la ingeniería concurrente y la agilidad?**<br>
+
+>Su diferencia se encuentra en que, la ingeniería concurrente se basa en los procesos, es decir, el resultado depende en gran medida a los procesos y herramientas utilizadas y, en cambio, la agilidad se centra en factores como el conocimiento, el talento y la motivación de cada persona. 
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 ***
