@@ -90,6 +90,8 @@ Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se a
 
 # Diagrama conceptual
 
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto.jpg)
+
 # Preguntas de comprensión
 
 * **¿Qué es el Manifiesto Ágil?** <br>
