@@ -1,17 +1,17 @@
 # Resumen de contenidos
-**LA GESTION AGIL**
+**LA GESTION ÁGIL**
 
 Surgió como antítesis a la gestión de proyectos predictiva, ya que esta, se estaba quedando atrás en comparación a los productos que se fabrican hoy en día.
 
-**INGENIERIA DE SOFTWARE**
+**INGENIERÍA DE SOFTWARE**
 * Ingeniería de procesos
 * Gestión predictiva
 
-**EL MANIFIESTO AGIL**
+**EL MANIFIESTO ÁGIL**
 
-Descubrimiento de mejores métodos de para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
+Descubrimiento de mejores métodos para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
 
-**LOS 12 PRINCIPIOS DEL MANIFIESTO AGIL**
+**LOS 12 PRINCIPIOS DEL MANIFIESTO ÁGIL**
 
 * 	Satisfacer al cliente.
 * 	Requisitos cambiantes.
@@ -31,11 +31,11 @@ Descubrimiento de mejores métodos de para desarrollar software con los que se v
 
 Su forma de trabajo en equipos autoorganizados es como el avance en formación de los jugadores de rugby, de ahí el término.
 
-**DESMONTANDO LA GESTION DE PROYECTOS**
+**DESMONTANDO LA GESTIÓN DE PROYECTOS**
 
 **1. Desarrollo**
 
-El desarrollo puede darse de forma completa (la descripción de lo que se desea esta completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
+El desarrollo puede darse de forma completa (la descripción de lo que se desea está completa al inicio del proyecto) o incremental (la descripción no está disponible al inicio).
 
 **2. Trabajo**
 
@@ -43,17 +43,17 @@ El trabajo puede ser secuencial (una fase comienza cuando se termina la anterior
 
 **3. Conocimiento**
 
-El conocimiento puede estar en los procesos (explicito) o en las personas (tácito).
+El conocimiento puede estar en los procesos (explícito) o en las personas (tácito).
 
-**INGENIERIA SECUENCIAL**
+**INGENIERÍA SECUENCIAL**
 
 Tiene como objetivo ofrecer resultados predecibles.
 
-**GESTION EVOLUTIVA: INGENIERIA CONCURRENTE Y AGILIDAD**
+**GESTION EVOLUTIVA: INGENIERÍA CONCURRENTE Y AGILIDAD**
 
 La gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
 
-**DIFERENCIANDO LAS PRACTICAS DE LOS PRINCIPIOS Y VALORES SCRUM**
+**DIFERENCIANDO LAS PRÁCTICAS DE LOS PRINCIPIOS Y VALORES SCRUM**
 
 Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más allá.
 
