@@ -26,7 +26,7 @@ No superar 300 palabras
 
 **TABLERO KANBAN:** tablero en el que el equipo anota tareas o historias de usuario, ordenados progresivamente de izquierda a derecha, respondiendo a las circunstancias del producto y del equipo. Su finalidad es gestionar de manera clara y visual, mantener el ritmo y compartir información entre el equipo. 
 
-**REVISIÓN DEL SPRINT: reunión realizada al final de cada Sprint que marca el ritmo de construcción, y la trayectoria de la visión del producto, comprobando como consecuencia el incremento. Asiste todo el equipo scrum y todas las personas implicadas en el proyecto. Esta reunión es determinante para obtener feedback relevante para el propietario del producto. **
+**REVISIÓN DEL SPRINT:** reunión realizada al final de cada Sprint que marca el ritmo de construcción, y la trayectoria de la visión del producto, comprobando como consecuencia el incremento. Asiste todo el equipo scrum y todas las personas implicadas en el proyecto. Esta reunión es determinante para obtener feedback relevante para el propietario del producto. 
 
 **INCREMENTO TERMINADO/ DONE:** consiste en la parte de producto del Sprint considerada entregable al cliente tras los procesos de validación y verificación oportunos. 
 
