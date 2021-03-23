@@ -18,7 +18,7 @@ No superar 300 palabras
 
 **INCREMENTO:** parte del producto terminada, aprobada y operativa producida en un sprint y que es entregada al siguiente. Se producen en cada Sprint, salvo en el primero el cual es una excepción cuando tiene objetivos necesarios para comenzar un proyecto. El objetivo del incremento es cumplir con las medidas de calidad que requiere el producto. 
 
-**REUNIONES DE RETROSPECTIVA: reuniones cuya finalidad es la reflexión sobre la forma de trabajar -encontrando así fortalezas y debilidades- y la mejora del Sprint. Se produce tras realizar la revisión de cada Sprint. En conclusión, la finalidad de esta reunión es determinar cómo se está realizando el trabajo. **
+**REUNIONES DE RETROSPECTIVA:** reuniones cuya finalidad es la reflexión sobre la forma de trabajar -encontrando así fortalezas y debilidades- y la mejora del Sprint. Se produce tras realizar la revisión de cada Sprint. En conclusión, la finalidad de esta reunión es determinar cómo se está realizando el trabajo. 
 
 **REUNIÓN DE PLANIFICACIÓN DEL SPRINT:** consiste en una reunión realizada al principio, cuya base es la prioridad y necesidad del cliente, donde se determinarán las funcionalidades del producto al finalizar el Sprint. Esta reunión es conducida por el scrum master y deben asistir los desarrolladores y el propietario del producto, donde se determinará si el Sprint es valioso, qué se podrá hacer en él y cómo se va a realizar el trabajo. 
 
