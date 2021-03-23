@@ -14,7 +14,24 @@ No superar 300 palabras
 
 **INTERFAZ:** puntos de contacto que establecen un contrato que permite el intercambio de información entre elementos que forman parte de la arquitectura de un sistema de software.
 
-**USUARIOS BETA:** usuario de programas cuyos ejecutables están pendientes de terminar su fase de desarrollo, que tienen un funcionamiento completo, pero que aún no están totalmente terminados presentando fallos de diversos tipos o características pendientes de implementar
+**USUARIOS BETA:** usuario de programas cuyos ejecutables están pendientes de terminar su fase de desarrollo, que tienen un funcionamiento completo, pero que aún no están totalmente terminados presentando fallos de diversos tipos o características pendientes de implementar.
+
+**INCREMENTO:** parte del producto terminada, aprobada y operativa producida en un sprint y que es entregada al siguiente. Se producen en cada Sprint, salvo en el primero el cual es una excepción cuando tiene objetivos necesarios para comenzar un proyecto. El objetivo del incremento es cumplir con las medidas de calidad que requiere el producto. 
+
+**REUNIONES DE RETROSPECTIVA: reuniones cuya finalidad es la reflexión sobre la forma de trabajar -encontrando así fortalezas y debilidades- y la mejora del Sprint. Se produce tras realizar la revisión de cada Sprint. En conclusión, la finalidad de esta reunión es determinar cómo se está realizando el trabajo. **
+
+**REUNIÓN DE PLANIFICACIÓN DEL SPRINT:** consiste en una reunión realizada al principio, cuya base es la prioridad y necesidad del cliente, donde se determinarán las funcionalidades del producto al finalizar el Sprint. Esta reunión es conducida por el scrum master y deben asistir los desarrolladores y el propietario del producto, donde se determinará si el Sprint es valioso, qué se podrá hacer en él y cómo se va a realizar el trabajo. 
+
+**OBJETIVO DEL SPRINT:** fase en el que se sintetiza cuál es el valor que se entrega al cliente, para garantizar que todo el equipo comprende y comparte la finalidad del trabajo. 
+
+**TABLERO KANBAN:** tablero en el que el equipo anota tareas o historias de usuario, ordenados progresivamente de izquierda a derecha, respondiendo a las circunstancias del producto y del equipo. Su finalidad es gestionar de manera clara y visual, mantener el ritmo y compartir información entre el equipo. 
+
+**REVISIÓN DEL SPRINT: reunión realizada al final de cada Sprint que marca el ritmo de construcción, y la trayectoria de la visión del producto, comprobando como consecuencia el incremento. Asiste todo el equipo scrum y todas las personas implicadas en el proyecto. Esta reunión es determinante para obtener feedback relevante para el propietario del producto. **
+
+**INCREMENTO TERMINADO/ DONE:** consiste en la parte de producto del Sprint considerada entregable al cliente tras los procesos de validación y verificación oportunos. 
+
+**SPRINT BACKLOG:** consiste en la pila del Sprint en la que todo el equipo colabora en su confección. En ella aparecen la lista de todas las tareas necesarias para construir las historias de usuario – descompuestas en unidades de trabajo- a realizar en el Sprint. Proporciona comunicación visual directa y debe incluir solamente información necesaria. Además, registra el esfuerzo que le queda a cada tarea.  
+
 
 
 # Diagrama conceptual
