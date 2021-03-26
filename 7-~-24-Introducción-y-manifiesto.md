@@ -115,3 +115,6 @@ Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se a
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 ***
+En esta primera parte un enlace de interés podría ser: 
+https://www.agilealliance.org/agile101/
+En él se introduce en el desarrollo de software ágil, además de indicar su ideología y metodología. 
