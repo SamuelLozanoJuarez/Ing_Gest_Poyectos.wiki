@@ -35,7 +35,7 @@ No superar 300 palabras
 
 
 # Diagrama conceptual
-<img src="https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM.jpg" width="5000">
+![image](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM.jpg)
 # Preguntas de comprensión
 Añade 1 a 5 preguntas de texto abierto
 
