@@ -41,6 +41,17 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 ### Diagrama completo
 ![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM.jpg)
 
+### Tácticas
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM_1.jpg)
+
+### Elementos - Equipo SCRUM
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM_2.jpg)
+
+### Elementos - Artefactos
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM_3.jpg)
+
+### Elementos - Eventos
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM_4.jpg)
 
 # Preguntas de comprensión
 Añade 1 a 5 preguntas de texto abierto
