@@ -35,7 +35,13 @@ No superar 300 palabras
 
 
 # Diagrama conceptual
-![image](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM.jpg)
+Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). 
+De igual manera, a continuación del esquema completo se encuentran subidas las diferentes partes del diagrama con mayor resolución.
+
+### Diagrama completo
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM.jpg)
+
+
 # Preguntas de comprensión
 Añade 1 a 5 preguntas de texto abierto
 
