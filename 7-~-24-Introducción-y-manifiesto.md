@@ -89,6 +89,8 @@ Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se a
 
 
 # Diagrama conceptual
+Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). 
+De igual manera, a continuación del esquema completo se encuentran subidas las diferentes partes del diagrama con mayor resolución.
 
 ![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto.jpg)
 
