@@ -92,7 +92,17 @@ Si el foco está puesto en el proceso no se está haciendo agilidad. Cuando se a
 Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). 
 De igual manera, a continuación del esquema completo se encuentran subidas las diferentes partes del diagrama con mayor resolución.
 
+### Diagrama completo
 ![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto.jpg)
+
+### Introducción
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto_1.jpg)
+
+### Manifiesto ágil
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto_2.jpg)
+
+### Scrum
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Introducci%C3%B3n%20y%20manifiesto_3.jpg)
 
 # Preguntas de comprensión
 
