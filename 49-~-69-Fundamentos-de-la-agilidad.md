@@ -28,13 +28,13 @@ En fundamentos de la agilidad, los enlaces de interés son:
 1.	https://www.agilealliance.org/glossary/atdd/ : Se introduce al desarrollo guiado por pruebas o ATDD. 
 2.	https://www.agilealliance.org/glossary/epic/ : Proporciona información sobre lo que es una historia de gran tamaño de usuario (epic).
 3.	 https://www.agilealliance.org/ : útil para explicar conocimientos básicos sobre estimación ágil.  
-4.	https://www.agilealliance.org/glossary/facilitation/ : proporciona información sobre lo que es un facilitador en una reunión. 
-5.	https://www.agilealliance.org/glossary/incremental-development/ : proporciona información sobre lo que es el desarrollo incremental
+4.	https://www.agilealliance.org/glossary/facilitation/ : trata sobre lo que es un facilitador en una reunión. 
+5.	https://www.agilealliance.org/glossary/incremental-development/ : explica lo que es el desarrollo incremental
 6.	https://www.agilealliance.org/glossary/information-radiators/ : proporciona información sobre lo que es un radiador de información. 
-7.	https://www.agilealliance.org/glossary/iterative-development/ : proporciona información sobre el desarrollo iterativo. 
-8.	https://www.agilealliance.org/glossary/kanban/ : proporciona información sobre Kanban.
-9.	https://www.agilealliance.org/glossary/pairing/ : proporciona información sobre la programación/trabajo en pareja. 
+7.	https://www.agilealliance.org/glossary/iterative-development/ : se puede extraer información sobre el desarrollo iterativo. 
+8.	https://www.agilealliance.org/glossary/kanban/ : desarrolla Kanban.
+9.	https://www.agilealliance.org/glossary/pairing/ : trata sobre la programación/trabajo en pareja. 
 10.	https://www.agilealliance.org/glossary/poker/ : proporciona información sobre la planificación/estimación de póquer.  
-11.	https://www.agilealliance.org/glossary/relative-estimation/ : proporciona información sobre la estimación relativa. 
-12.	https://www.agilealliance.org/glossary/taskboard/ : proporciona información sobre el tablero de tareas. 
-13.	https://www.agilealliance.org/glossary/user-stories/ : proporciona información sobre la historia de usuario
+11.	https://www.agilealliance.org/glossary/relative-estimation/ : explica la estimación relativa. 
+12.	https://www.agilealliance.org/glossary/taskboard/ : se desarrolla información sobre el tablero de tareas. 
+13.	https://www.agilealliance.org/glossary/user-stories/ : trata sobre la historia de usuario
