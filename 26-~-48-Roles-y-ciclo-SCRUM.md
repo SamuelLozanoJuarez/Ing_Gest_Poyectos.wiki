@@ -79,10 +79,10 @@ Añade 1 a 5 preguntas de texto abierto
 
 ¿Qué tiene por objetivo una reunión de planificación del Sprint?
 
-> Tiene como objetivo dar respuesta a tres preguntas: por qué es valioso, exponiendo el propietario del producto el objetivo final del sprint; qué se 
-> puede hacer, aquí los desarrolladores son quienes determinan la pila del producto y en caso de dudas en alguno de los requisitos se puede hablar y 
-> explicar más de esa tarea y; cómo se va a realizar cada elemento de la pila, se reparten tareas que puedan realizarse en un mismo día de trabajo. Esta 
-> reunión se divide en dos partes, primero se determina que se entregará al final del sprint, respondiendo la primera pregunta y después se comenta como > se realizarán las tareas estimando el tiempo y los requisitos, donde se responden las dos últimas preguntas.
+>Tiene como objetivo dar respuesta a tres preguntas: por qué es valioso, exponiendo el propietario del producto el objetivo final del sprint; qué se 
+puede hacer, aquí los desarrolladores son quienes determinan la pila del producto y en caso de dudas en alguno de los requisitos se puede hablar y 
+explicar más de esa tarea y; cómo se va a realizar cada elemento de la pila, se reparten tareas que puedan realizarse en un mismo día de trabajo. Esta 
+reunión se divide en dos partes, primero se determina que se entregará al final del sprint, respondiendo la primera pregunta y después se comenta como se realizarán las tareas estimando el tiempo y los requisitos, donde se responden las dos últimas preguntas.
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 En roles y ciclo SCRUM, los enlaces de interés son: 
