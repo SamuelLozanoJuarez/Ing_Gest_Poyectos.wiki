@@ -71,3 +71,13 @@ Añade 1 a 5 preguntas de texto abierto
 >el producto como lo son dirección, gerencias, marketing, comerciales, etc.
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+En Fundamentos de agilidad, los enlaces de interés son: 
+1.	https://www.agilealliance.org/glossary/backlog/ : Se proporciona información sobre la pila del producto. 
+2.	https://www.agilealliance.org/glossary/burndown-chart/ : facilita información sobre el burn down chart o gráfico de avance. 
+3.	https://www.agilealliance.org/glossary/daily-meeting/ : provee información sobre el scrum diario/ reunión diaria. 
+4.	https://www.agilealliance.org/glossary/definition-of-done/ : se obtiene información sobre los procedimientos y pautas que catalogan a un producto como “terminado”. 
+5.	https://www.agilealliance.org/glossary/definition-of-ready/ : trata sobre los parámetros necesarios para considerar a una historia de usuario lista para ser descompuesta en tareas, estimada e incluida en un sprint.  
+6.	https://www.agilealliance.org/glossary/iteration/ : proporciona información sobre lo que es una iteración. 
+7.	https://www.agilealliance.org/glossary/milestone-retrospective/ : desarrolla información sobre la retrospectiva del sprint. 
+8.	https://www.agilealliance.org/glossary/mvp/: explica lo que es un producto mínimo viable. 
+9.	https://www.agilealliance.org/glossary/three-qs/ : se puede extraer información sobre las 3 preguntas a realizar en la reunión diaria. 
