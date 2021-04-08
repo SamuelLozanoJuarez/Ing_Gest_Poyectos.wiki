@@ -130,3 +130,5 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 En esta primera parte un enlace de interés podría ser: 
 https://www.agilealliance.org/agile101/
 En él se introduce en el desarrollo de software ágil, además de indicar su ideología y metodología. 
+https://www.agilealliance.org/agile101/the-agile-manifesto/
+https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/
