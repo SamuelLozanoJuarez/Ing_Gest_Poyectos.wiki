@@ -59,7 +59,7 @@ Añade 1 a 5 preguntas de texto abierto
 ¿Qué eventos se producen a lo largo de un Sprint?
 
 Un Sprint se inicia con una **reunión de planificación del sprint**, donde se establecen los objetivos de este. Durante los dias del Sprint
-se producen **scrum diarios** para comprobar el avance diario y los posibles impedimentos. A la hora de finalizarlo, hay dos eventos,**revisión del Sprint** y 
+se producen ***scrum diarios*** para comprobar el avance diario y los posibles impedimentos. A la hora de finalizarlo, hay dos eventos,**revisión del Sprint** y 
 **retrospectiva de este mismo**,la primera (revisión) es una reunión de todo el equipo scrum y de los implicados en el proyecto en la que se ven los resultados 
 del Sprint y la segunda (retrospectiva) también es una reunión en la que se reune el equipo pero para comentar la forma de trabajar en el Sprint, tanto los puntos
 positivos como los negativos para mejorarlo en el futuro.
