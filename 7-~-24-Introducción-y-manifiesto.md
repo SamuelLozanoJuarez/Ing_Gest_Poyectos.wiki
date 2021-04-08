@@ -127,8 +127,13 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 ***
-En esta primera parte un enlace de interés podría ser: 
-https://www.agilealliance.org/agile101/
-En él se introduce en el desarrollo de software ágil, además de indicar su ideología y metodología. 
-https://www.agilealliance.org/agile101/the-agile-manifesto/
-https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/
+En Introducción y manifiesto, los enlaces de interés son: 
+1.  https://www.agilealliance.org/agile101/ : En él se introduce en el desarrollo de software ágil, su ideología y metodología. Además, también relaciona el software ágil con la gestión de proyectos o el análisis empresarial. 
+2.  https://www.agilealliance.org/agile101/the-agile-manifesto/ : De éste enlace se puede extraer una pequeña introducción a lo que es el manifiesto ágil. 
+3.  https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/ : En él, se muestran los 12 principios que hay detrás del manifiesto ágil
+4.  https://www.agilealliance.org/agile101/subway-map-to-agile-practices/ : Se proporciona un pequeño mapa/ diagrama sobre cómo funcionan las prácticas ágiles. 
+5.  https://www.agilealliance.org/agile101/agile-basics/ : Se proporcionan una serie de vídeos, los cuales son útiles para entender los conceptos básicos sobre la gestión ágil. 
+6. https://www.agilealliance.org/glossary/xp/ : trata sobre la programación extrema. 
+7. https://www.agilealliance.org/glossary/rules-of-simplicity/: desarrolla información sobre la simplicidad. 
+8. https://www.agilealliance.org/glossary/scrum/ : proporciona información sobre scrum. 
+9. https://www.agilealliance.org/glossary/scrum-master/ : trata sobre scrum master. 
