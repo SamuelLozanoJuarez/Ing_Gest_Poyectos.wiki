@@ -71,7 +71,7 @@ Añade 1 a 5 preguntas de texto abierto
 >el producto como lo son dirección, gerencias, marketing, comerciales, etc.
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-En Fundamentos de agilidad, los enlaces de interés son: 
+En roles y ciclo SCRUM, los enlaces de interés son: 
 1.	https://www.agilealliance.org/glossary/backlog/ : Se proporciona información sobre la pila del producto. 
 2.	https://www.agilealliance.org/glossary/burndown-chart/ : facilita información sobre el burn down chart o gráfico de avance. 
 3.	https://www.agilealliance.org/glossary/daily-meeting/ : provee información sobre el scrum diario/ reunión diaria. 
