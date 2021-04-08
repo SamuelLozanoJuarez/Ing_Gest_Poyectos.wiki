@@ -24,13 +24,17 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 Añade 1 a 5 preguntas de texto abierto
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-En Fundamentos de agilidad, los enlaces de interés son: 
-1.	https://www.agilealliance.org/glossary/backlog/ : Se proporciona información sobre la pila del producto. 
-2.	https://www.agilealliance.org/glossary/burndown-chart/ : facilita información sobre el burn down chart o gráfico de avance. 
-3.	https://www.agilealliance.org/glossary/daily-meeting/ : provee información sobre el scrum diario/ reunión diaria. 
-4.	https://www.agilealliance.org/glossary/definition-of-done/ : se obtiene información sobre los procedimientos y pautas que catalogan a un producto como “terminado”. 
-5.	https://www.agilealliance.org/glossary/definition-of-ready/ : trata sobre los parámetros necesarios para considerar a una historia de usuario lista para ser descompuesta en tareas, estimada e incluida en un sprint.  
-6.	https://www.agilealliance.org/glossary/iteration/ : proporciona información sobre lo que es una iteración. 
-7.	https://www.agilealliance.org/glossary/milestone-retrospective/ : desarrolla información sobre la retrospectiva del sprint. 
-8.	https://www.agilealliance.org/glossary/mvp/: explica lo que es un producto mínimo viable. 
-9.	https://www.agilealliance.org/glossary/three-qs/ : se puede extraer información sobre las 3 preguntas a realizar en la reunión diaria. 
+En fundamentos de la agilidad, los enlaces de interés son: 
+1.	https://www.agilealliance.org/glossary/atdd/ : Se introduce al desarrollo guiado por pruebas o ATDD. 
+2.	https://www.agilealliance.org/glossary/epic/ : Proporciona información sobre lo que es una historia de gran tamaño de usuario (epic).
+3.	 https://www.agilealliance.org/ : útil para explicar conocimientos básicos sobre estimación ágil.  
+4.	https://www.agilealliance.org/glossary/facilitation/ : proporciona información sobre lo que es un facilitador en una reunión. 
+5.	https://www.agilealliance.org/glossary/incremental-development/ : proporciona información sobre lo que es el desarrollo incremental
+6.	https://www.agilealliance.org/glossary/information-radiators/ : proporciona información sobre lo que es un radiador de información. 
+7.	https://www.agilealliance.org/glossary/iterative-development/ : proporciona información sobre el desarrollo iterativo. 
+8.	https://www.agilealliance.org/glossary/kanban/ : proporciona información sobre Kanban.
+9.	https://www.agilealliance.org/glossary/pairing/ : proporciona información sobre la programación/trabajo en pareja. 
+10.	https://www.agilealliance.org/glossary/poker/ : proporciona información sobre la planificación/estimación de póquer.  
+11.	https://www.agilealliance.org/glossary/relative-estimation/ : proporciona información sobre la estimación relativa. 
+12.	https://www.agilealliance.org/glossary/taskboard/ : proporciona información sobre el tablero de tareas. 
+13.	https://www.agilealliance.org/glossary/user-stories/ : proporciona información sobre la historia de usuario
