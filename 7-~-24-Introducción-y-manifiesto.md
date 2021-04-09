@@ -109,7 +109,7 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 * **¿Qué es el Manifiesto Ágil?** <br>
 
 > Es un documento que reúne cuatro postulados en los que se basan los métodos ágiles. 
-> Estos postulados determinan una mayor importancia a los individuos y su interacción, el software que funciona, la colaboración con el cliente y la > respuesta al cambio restándole importancia a los procesos y herramientas, el exceso de documentación, la negociación y el seguir un plan.
+> Estos postulados determinan una mayor importancia a los individuos y su interacción, el software que funciona, la colaboración con el cliente y la respuesta al cambio restándole importancia a los procesos y herramientas, el exceso de documentación, la negociación y el seguir un plan.
 
 
 
