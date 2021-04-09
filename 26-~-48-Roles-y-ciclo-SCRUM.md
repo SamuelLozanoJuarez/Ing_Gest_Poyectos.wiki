@@ -4,8 +4,8 @@
 
 Roles:
 * Comprometidos
-1. Desarrollador
-2. Propietario
+  1. Desarrollador
+  2. Propietario
 
 * Implicados
 1. Srum master
