@@ -18,7 +18,14 @@ No superar 300 palabras
 
 **POKA-YOKE:** técnica a prueba de errores utilizados para hacer imposible el error humano o bien resaltar el error de forma evidente una vez se haya producido.  
 # Diagrama conceptual
-Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). De igual manera, se subirá el esquema segmentado en varias partes para poder observarlo con mayor resolución.
+
+### Medición y estimación ágil
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Medici%C3%B3n%20y%20estimaci%C3%B3n.jpeg)
+### Principios y valores scrum
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Principios%20y%20valores.jpg)
+### Prácticas para flexibilizar scrum
+![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Flexibilidad%20SCRUM.jpg)
 
 # Preguntas de comprensión
 Añade 1 a 5 preguntas de texto abierto
