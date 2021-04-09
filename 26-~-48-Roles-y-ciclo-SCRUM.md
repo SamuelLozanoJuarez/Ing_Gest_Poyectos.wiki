@@ -122,9 +122,9 @@ se producen **scrum diarios** para comprobar el avance diario y los posibles imp
 * **¿Qué roles hay en un equipo de scrum y cómo se les clasifica?**
 
 >Dentro de un proyecto, las personas tienen distintos compromisos y responsabilidades, es por esto que se les divide en dos roles: <br>
-* Los comprometidos donde se encuentran los desarrolladores del producto y el propietario de este mismo, quien es responsable de
+>* Los comprometidos donde se encuentran los desarrolladores del producto y el propietario de este mismo, quien es responsable de
 conseguir el mejor producto posible para los usuarios, clientes y demás implicados en el proyecto<br>
-* Los implicados como el scrum master, quien se encarga del correcto funcionamiento del equipo scrum y otras partes interesadas en
+>* Los implicados como el scrum master, quien se encarga del correcto funcionamiento del equipo scrum y otras partes interesadas en
 el producto como lo son dirección, gerencias, marketing, comerciales, etc.
 
 * **¿Qué es la pila del producto y qué tiene de objetivo?**
