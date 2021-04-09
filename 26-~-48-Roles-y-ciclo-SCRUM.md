@@ -3,21 +3,21 @@
 **el ciclo scrum**
 
 Roles:
-•	Comprometidos
-o	Desarrollador
-o	Propietario
-•	Implicados
-o	Srum master
+* Comprometidos
+1. Desarrollador
+2. Propietario
+* Implicados
+1. Srum master
 Artefactos:
-•	Pila del producto
-•	Pila del sprint
-•	Incremento
+* Pila del producto
+* Pila del sprint
+* Incremento
 Eventos:
-•	Sprint
-•	Reunión de planificación del sprint
-•	Scrum diario
-•	Revision del sprint
-•	Retrospectiva del sprint
+* Sprint
+* Reunión de planificación del sprint
+* Scrum diario
+* Revision del sprint
+* Retrospectiva del sprint
 
 **Revisión de las iteraciones**
 
@@ -47,11 +47,11 @@ Es la parte de producto producida en un sprint y que se encuentra en condiciones
 **Eventos**
 
 Son las prácticas y actividades que forman la rutina de trabajo en scrum:
-•	Sprint (iteración): es el núcleo fundamental de scrum, en torno al que se organizan todos los demás.
-•	Reunión de planificación del sprint: consiste en marcar el inicio del sprint, el objetivo y las tareas.
-•	Scrum diario: es una reunión corta que se realiza de forma diaria en la que el equipo comprueba que se está avanzando a un ritmo adecuado, o de lo contrario, si hay algún impedimento detectarlo y actuar en consecuencia lo antes posible.
-•	Revisión del sprint: es el análisis e inspección del incremento generado.
-•	Retrospectiva del sprint: es la reunión que tiene lugar al finalizar el sprint en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras.
+* Sprint (iteración): es el núcleo fundamental de scrum, en torno al que se organizan todos los demás.
+* Reunión de planificación del sprint: consiste en marcar el inicio del sprint, el objetivo y las tareas.
+* Scrum diario: es una reunión corta que se realiza de forma diaria en la que el equipo comprueba que se está avanzando a un ritmo adecuado, o de lo contrario, si hay algún impedimento detectarlo y actuar en consecuencia lo antes posible.
+* Revisión del sprint: es el análisis e inspección del incremento generado.
+* Retrospectiva del sprint: es la reunión que tiene lugar al finalizar el sprint en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras.
 
 
 # Glosario de términos
