@@ -1,5 +1,6 @@
 # Resumen de contenidos
 **Desarrolladores**
+
 Responsable de producir un incremento para el cliente con cada iteración.
 **Scrum master**
 Garantiza que el marco scrum funcione
