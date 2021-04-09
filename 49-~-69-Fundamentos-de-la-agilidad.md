@@ -1,4 +1,35 @@
 # Resumen de contenidos
+
+**Medición y estimación ágil**
+
+Los dos conceptos claves son que no se mide el trabajo ya hecho sino el restante y que se mide empleando unidades relativas.
+
+**Tiempo real y tiempo ideal**
+
+El tiempo ideal es el tiempo de trabajo en condiciones ideales. Por lo tanto, a la hora de estimar es importante ser conscientes de la diferencia entre el tiempo ideal y el tiempo real.
+
+
+**Principios y valores scrum**
+
+Principios:
+* Entrega de valor.
+* Mejora continua.
+* Desarrollo iterativo e incremental.
+* Ritmo de trabajo sostenible
+* Atención continua a la excelencia.
+* Operativa visible
+* Cadencia y sincronización global.
+* Personas sobre procesos.
+
+Valores:
+* Asertividad.
+* Valoración del talento.
+* Claridad.
+* Confianza.
+* Estructura des jerarquizada.
+* Propósito común.
+
+
 **Desarrolladores**
 
 Responsable de producir un incremento para el cliente con cada iteración.
