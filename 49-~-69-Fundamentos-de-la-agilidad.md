@@ -3,8 +3,10 @@
 
 Responsable de producir un incremento para el cliente con cada iteración.
 **Scrum master**
+
 Garantiza que el marco scrum funcione
 **Artefactos**
+
 Los artefactos facilitan el desarrollo de los principios ágiles
 **Pila del producto**
 permite asumir la variabilidad del entorno de negocio
