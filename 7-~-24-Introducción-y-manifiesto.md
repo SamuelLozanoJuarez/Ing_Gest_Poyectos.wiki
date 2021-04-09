@@ -125,6 +125,14 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 
 >Su diferencia se encuentra en que, la ingeniería concurrente se basa en los procesos, es decir, el resultado depende en gran medida a los procesos y herramientas utilizadas y, en cambio, la agilidad se centra en factores como el conocimiento, el talento y la motivación de cada persona. 
 
+* **¿Por qué está formada una gestión de un proyecto?** <br>
+
+>La gestión de proyectos se descompone en tres conceptos: el desarrollo, el cual puede ser completo o incremental, siendo las prácticas PMBOK quienes
+implementan el primer tipo y las prácticas ágiles el segundo; el trabajo, quien puede ser en cascada o concurrente y; el conocimiento, que puede 
+basarse en el conocimiento de las personas o en los procesos. Dependiendo que se elija en cada concepto se dará un modelo de gestión, como la gestión 
+predictiva o la gestión evolutiva.
+
+
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 ***
 En Introducción y manifiesto, los enlaces de interés son: 
