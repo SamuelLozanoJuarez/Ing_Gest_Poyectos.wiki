@@ -1,5 +1,58 @@
 # Resumen de contenidos
-No superar 300 palabras
+
+**el ciclo scrum**
+
+Roles:
+•	Comprometidos
+o	Desarrollador
+o	Propietario
+•	Implicados
+o	Srum master
+Artefactos:
+•	Pila del producto
+•	Pila del sprint
+•	Incremento
+Eventos:
+•	Sprint
+•	Reunión de planificación del sprint
+•	Scrum diario
+•	Revision del sprint
+•	Retrospectiva del sprint
+
+**Revisión de las iteraciones**
+
+La duración del sprint es el período de tiempo máximo para descubrir planteamientos erróneos, mejorables, o malinterpretaciones en las funcionalidades del producto.
+
+**Desarrollo incremental**
+
+El desarrollo incremental ofrece al final de cada iteración una parte de producto operativa,
+
+**Solapamiento de fases**
+
+Las distintas fases en scrum se solapan y avanzan de forma simultánea.
+
+**Autogestión**
+
+La gestión predictiva asigna al rol de gestor del proyecto la responsabilidad de su gestión y resolución.
+
+**Colaboración**
+
+Todos los miembros del equipo colaboran de forma abierta con los demás.
+
+
+**Incremento**
+
+Es la parte de producto producida en un sprint y que se encuentra en condiciones de ser entregada al cliente (terminada, probada y operativa).
+
+**Eventos**
+
+Son las prácticas y actividades que forman la rutina de trabajo en scrum:
+•	Sprint (iteración): es el núcleo fundamental de scrum, en torno al que se organizan todos los demás.
+•	Reunión de planificación del sprint: consiste en marcar el inicio del sprint, el objetivo y las tareas.
+•	Scrum diario: es una reunión corta que se realiza de forma diaria en la que el equipo comprueba que se está avanzando a un ritmo adecuado, o de lo contrario, si hay algún impedimento detectarlo y actuar en consecuencia lo antes posible.
+•	Revisión del sprint: es el análisis e inspección del incremento generado.
+•	Retrospectiva del sprint: es la reunión que tiene lugar al finalizar el sprint en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras.
+
 
 # Glosario de términos
 **DEMO:** Aunque en algunos casos se plantea como una celebración o una reunión de cierre, lo cierto es que en ella el equipo de trabajo enseña el resultado final del proyecto. En este caso, el Product Owner sí acude de forma activa: es el que se encarga de validar o no los resultados. En el caso del Scrum Máster, debe tomar nota de aquellos aspectos por mejorar en caso de que los haya. A esta reunión también pueden asistir personas ajenas al proyecto en calidad de observadores.
