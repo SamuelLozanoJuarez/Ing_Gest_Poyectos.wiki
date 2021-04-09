@@ -1,5 +1,44 @@
 # Resumen de contenidos
-No superar 300 palabras
+**Desarrolladores**
+Responsable de producir un incremento para el cliente con cada iteración.
+**Scrum master**
+Garantiza que el marco scrum funcione
+**Artefactos**
+Los artefactos facilitan el desarrollo de los principios ágiles
+**Pila del producto**
+permite asumir la variabilidad del entorno de negocio
+hace posible el principio de desarrollo iterativo 
+el propietario y el equipo comparten la visión del producto
+**Pila del sprint**
+es el artefacto que delimita el trabajo de un incremento
+es una herramienta de comunicación interna
+**Incremento**
+la presentación de una parte del producto terminada
+**Eventos**
+**Sprint**
+Mejora continua
+Ritmo de trabajo sostenible
+Cadencia y sincronización global
+**Reunión de planificación del sprint**
+Equipo y product owner colaboran de forma directa
+**Scrum diario**
+En esta reunión el equipo se ubica
+**Revisión del sprint**
+el equipo vuelve a colaborar directamente con el propietario.
+
+**Retrospectiva del sprint**
+Se analizan los métodos de trabajo empleados por el equipo.
+**Prácticas para flexibilizar scrum:**
+* Gráfico burn down.
+* Estimación de póquer.
+* Kanban.
+* Trabajo en pareja.
+* Técnicas a prueba de errores.
+* Estimación en la pared.
+* Gráfico de producto.
+* Diagrama de espina.
+* Diagrama de árbol.
+
 
 # Glosario de términos
 **ARTEFACTO:** herramienta de scrum que facilita el desarrollo de los principios ágiles.  
