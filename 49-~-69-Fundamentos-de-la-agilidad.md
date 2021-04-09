@@ -148,7 +148,7 @@ Si por el contrario la línea de avance se encuentra por debajo de la diagonal d
 Sobre las espinas mas pequeñas se irán añadiendo las diferentes causas y se realizara una pregunta de porque sucede dicha causa hasta obtener todas las posibles opciones.
 Estos diagramas permiten ver todas las posibles causas de un problema de una forma muy visual y es bastante útil en el trabajo de equipo.
 
-El diagrama de árbol , es otro tipo de diagrama que también nos permite representar un problema.
+>El diagrama de árbol , es otro tipo de diagrama que también nos permite representar un problema.
 En las raíces del árbol se encuentran las causas del problema, en el tronco se representa el problema principal y en las hojas o ramas se representan los efectos o las consecuencias.
 De esta forma de un vistazo se puede entender que es lo que esta ocurriendo ( el problema), porque esta ocurriendo ( las causas) y que esta provocando(efectos y consecuencias)
 
