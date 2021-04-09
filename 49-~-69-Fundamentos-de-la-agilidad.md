@@ -129,7 +129,33 @@ Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en l
 ![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Flexibilidad%20SCRUM.jpg)
 
 # Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
+**¿Qué criterios existen para estimar una tarea siguiendo la estimación de póquer?**
+
+La estimación Póquer se utiliza para planificar el sprint. Cada miembro del equipo dispone de un juego de cartas, el mas usado suele ser el que tiene números en sucesión de Fibonacci. cada miembro del equipo muestra una carta para estimar la duración de la tarea, una vez mostradas las cartas existen distintas alternativas como seleccionar la media de las estimaciones, la mas optimista o la mas conservadora.
+En el caso que exista mucha dispersión entre alguna de las cartas mostradas se puede preguntar a los miembro del equipo en que se han basado para tomar esa decisión y una vez explicados volver a estimar la duración todos los miembros del equipo.
+En algunas ocasiones las estimaciones mostradas por el equipo pueden ser muy elevadas e incluso aparecer algún símbolo de infinito, en este caso seria conveniente pedir al product owner que simplifique la tarea en en tareas más pequeñas y volver a valorarlas 
+
+**¿ Que significa que la línea de avance este por arriba o por abajo de la diagonal de un gráfico burn down?**
+
+Este gráfico se actualiza diariamente con el trabajo que aun queda por realizar para terminar la tarea. 
+La diagonal del gráfico muestra el avance que se tiene que realizar diariamente para realizar la tarea gradualmente y finalizarla en el plazo estimado.
+Si la línea de avance esta por encima durante varios días, esto significa que el trabajo pendiente de realizar a esa altura del sprint es mayor que lo planificado y que es posible que al finalizar el sprint dicha tarea no se finalice. Esto sucede porque a la hora de estimar la duración de la tarea en el sprint se pensó que la tarea era mas sencilla  que en lo que en realidad era.
+Si por el contrario la línea de avance se encuentra por debajo de la diagonal del gráfico, significa que queda menos trabajo que lo planificado para terminar la tarea y que la tarea se terminará antes que se termine el sprint, en este caso en la estimación de la duración de la tarea se pensó que la tarea era mas difícil que lo que realmente era.
+
+**Explica el funcionamiento de un diagrama de espina de pez y de árbol**
+
+
+**¿ Cuales son las funciones del Scrum master?**
+
+La función del Scrum Master  es que la metodología scrum funcione, para ello tendrá que moderar las reuniones de scrum diarias y ayudar a que se resuelvan los problemas que aparecen en las reuniones diarias para que el equipo pueda avanzar según lo planificado, resumiendo se puede decir que las principales funciones del Scrum Master son eliminar los impedimentos y ayudar a ser mas productivo al equipo.
+En ocasiones el Scrum Master también puede tener otras responsabilidades , como por ejemplo tareas del Product Owner  como el product backlog y el sprint backlog pero si el equipo es estable y consolidado es aconsejable distribuir las responsabilidades entre los miembros del equipo.
+ 
+**¿ Que son los puntos de historia?**
+
+Los puntos de historia es una unidad relativa que ayuda a estimar la duración de una tarea comparándola con una tarea ya conocida.
+Los puntos de historia son diferentes para cada equipo de Scrum , ya que cada equipo determina una tarea referencia con la que se compararan las demás tareas y dependiendo de la dificultad y de la complejidad de la nueva tarea respecto a la tarea referencia se determinan los puntos de historia necesarios.
+Los puntos de historia sirven para dimensionar la estimación de una tarea y conocer la dificultad que supone dicha tarea para cada miembro del equipo , ya que dependiendo de los conocimientos y experiencia de cada miembro del equipo cada tarea les resultara mas o menos fácil.  
+
 
 # Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 En fundamentos de la agilidad, los enlaces de interés son: 
