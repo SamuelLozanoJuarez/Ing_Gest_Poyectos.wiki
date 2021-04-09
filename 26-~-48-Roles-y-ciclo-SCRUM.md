@@ -1,6 +1,6 @@
 # Resumen de contenidos
 
-**el ciclo scrum**
+**El ciclo scrum**
 
 Roles:
 * Comprometidos
