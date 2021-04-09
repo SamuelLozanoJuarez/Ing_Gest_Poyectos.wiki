@@ -3,12 +3,12 @@
 **El ciclo scrum**
 
 Roles:
-* Comprometidos
+* Comprometidos:
   1. Desarrollador
   2. Propietario
 
-* Implicados
-1. Srum master
+* Implicados:
+  1. Srum master
 
 Artefactos:
 * Pila del producto
