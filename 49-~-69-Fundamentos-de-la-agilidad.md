@@ -79,6 +79,11 @@ Se analizan los métodos de trabajo empleados por el equipo.
 **TDD:** consiste en desarrollar en primer lugar las pruebas que el código debe pasar y después el código (test driven development), utilizado en la programación ágil.  
 
 **POKA-YOKE:** técnica a prueba de errores utilizados para hacer imposible el error humano o bien resaltar el error de forma evidente una vez se haya producido.  
+
+**VERSION BETA:** versión de software que ha pasado la etapa de prueba interna, llamada "Alfa" y ha sido lanzada a los usuarios para pruebas públicas. La versión Beta del software suele ser un prototipo del producto final destinado al lanzamiento público.
+
+**LEY DE PARKINSON:** el trabajo (el alcance y el coste) tiende a expandirse hasta ocupar todo el tiempo disponible.
+
 # Diagrama conceptual
 Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). De igual manera, se subirá el esquema segmentado en varias partes para poder observarlo con mayor resolución.
 
