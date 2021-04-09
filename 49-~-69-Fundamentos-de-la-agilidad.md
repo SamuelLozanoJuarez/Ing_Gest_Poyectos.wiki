@@ -2,36 +2,56 @@
 **Desarrolladores**
 
 Responsable de producir un incremento para el cliente con cada iteración.
+
 **Scrum master**
 
 Garantiza que el marco scrum funcione
+
 **Artefactos**
 
 Los artefactos facilitan el desarrollo de los principios ágiles
+
 **Pila del producto**
+
 permite asumir la variabilidad del entorno de negocio
-hace posible el principio de desarrollo iterativo 
-el propietario y el equipo comparten la visión del producto
+Hace posible el principio de desarrollo iterativo 
+El propietario y el equipo comparten la visión del producto
+
 **Pila del sprint**
-es el artefacto que delimita el trabajo de un incremento
-es una herramienta de comunicación interna
+
+Es el artefacto que delimita el trabajo de un incremento
+Es una herramienta de comunicación interna
+
 **Incremento**
-la presentación de una parte del producto terminada
+
+La presentación de una parte del producto terminada
+
 **Eventos**
+
 **Sprint**
+
 Mejora continua
 Ritmo de trabajo sostenible
 Cadencia y sincronización global
+
 **Reunión de planificación del sprint**
+
 Equipo y product owner colaboran de forma directa
+
 **Scrum diario**
+
 En esta reunión el equipo se ubica
+
 **Revisión del sprint**
-el equipo vuelve a colaborar directamente con el propietario.
+
+El equipo vuelve a colaborar directamente con el propietario.
 
 **Retrospectiva del sprint**
+
 Se analizan los métodos de trabajo empleados por el equipo.
+
 **Prácticas para flexibilizar scrum:**
+
 * Gráfico burn down.
 * Estimación de póquer.
 * Kanban.
@@ -59,9 +79,6 @@ Se analizan los métodos de trabajo empleados por el equipo.
 **TDD:** consiste en desarrollar en primer lugar las pruebas que el código debe pasar y después el código (test driven development), utilizado en la programación ágil.  
 
 **POKA-YOKE:** técnica a prueba de errores utilizados para hacer imposible el error humano o bien resaltar el error de forma evidente una vez se haya producido.  
-**VERSION BETA:** versión de software que ha pasado la etapa de prueba interna, llamada "Alfa" y ha sido lanzada a los usuarios para pruebas públicas. La versión Beta del software suele ser un prototipo del producto final destinado al lanzamiento público.
-**LEY DE PARKINSON:** el trabajo (el alcance y el coste) tiende a expandirse hasta ocupar todo el tiempo disponible.
-
 # Diagrama conceptual
 Debido a que las imágenes del repositorio pierden calidad al ser enlazadas en la Wiki, si se desea obtener el diagrama conceptual con mayor calidad se recomienda descargar la imagen (de esta manera recuperará su calidad original). De igual manera, se subirá el esquema segmentado en varias partes para poder observarlo con mayor resolución.
 
