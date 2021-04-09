@@ -110,30 +110,30 @@ De igual manera, a continuación del esquema completo se encuentran subidas las 
 ![](https://github.com/SamuelLozanoJuarez/Ing_Gest_Poyectos/blob/main/Roles%20y%20ciclo%20SCRUM_4.jpg)
 
 # Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
 
-¿Qué eventos se producen a lo largo de un Sprint?
+
+* **¿Qué eventos se producen a lo largo de un Sprint?**
 
 >Un Sprint se inicia con una **reunión de planificación del sprint**, donde se establecen los objetivos de este. Durante los dias del Sprint 
->se producen **scrum diarios** para comprobar el avance diario y los posibles impedimentos. A la hora de finalizarlo, hay dos eventos,
->**revisión del Sprint** y **retrospectiva de este mismo**,la primera (revisión) es una reunión de todo el equipo scrum y de los implicados en el >proyecto en la que se ven los resultados del Sprint y la segunda (retrospectiva) también es una reunión en la que se reúne el equipo pero para comentar >la forma de trabajar en el Sprint, tanto los puntos positivos como los negativos para mejorarlo en el futuro.
+se producen **scrum diarios** para comprobar el avance diario y los posibles impedimentos. A la hora de finalizarlo, hay dos eventos,
+**revisión del Sprint** y **retrospectiva de este mismo**,la primera (revisión) es una reunión de todo el equipo scrum y de los implicados en el proyecto en la que se ven los resultados del Sprint y la segunda (retrospectiva) también es una reunión en la que se reúne el equipo pero para comentar la forma de trabajar en el Sprint, tanto los puntos positivos como los negativos para mejorarlo en el futuro.
 
 
-¿Qué roles hay en un equipo de scrum y cómo se les clasifica?
+* **¿Qué roles hay en un equipo de scrum y cómo se les clasifica?**
 
 >Dentro de un proyecto, las personas tienen distintos compromisos y responsabilidades, es por esto que se les divide en dos roles: <br>
->* Los comprometidos donde se encuentran los desarrolladores del producto y el propietario de este mismo, quien es responsable de
->conseguir el mejor producto posible para los usuarios, clientes y demás implicados en el proyecto<br>
->* Los implicados como el scrum master, quien se encarga del correcto funcionamiento del equipo scrum y otras partes interesadas en
->el producto como lo son dirección, gerencias, marketing, comerciales, etc.
+* Los comprometidos donde se encuentran los desarrolladores del producto y el propietario de este mismo, quien es responsable de
+conseguir el mejor producto posible para los usuarios, clientes y demás implicados en el proyecto<br>
+* Los implicados como el scrum master, quien se encarga del correcto funcionamiento del equipo scrum y otras partes interesadas en
+el producto como lo son dirección, gerencias, marketing, comerciales, etc.
 
-¿Qué es la pila del producto y qué tiene de objetivo?
+* **¿Qué es la pila del producto y qué tiene de objetivo?**
 
 >Es un resumen en el que se exponen las peticiones del cliente, de los usuarios y de aquellas partes interesadas en el proyecto. Esta información 
->está en constante evolución y sirve de comunicación entre desarrolladores y clientes. Su objetivo es definir el producto que desean los clientes para
->que el propio equipo de desarrolladores pueda planificar su trabajo.
+está en constante evolución y sirve de comunicación entre desarrolladores y clientes. Su objetivo es definir el producto que desean los clientes para
+que el propio equipo de desarrolladores pueda planificar su trabajo.
 
-¿Qué tiene por objetivo una reunión de planificación del Sprint?
+* **¿Qué tiene por objetivo una reunión de planificación del Sprint?**
 
 >Tiene como objetivo dar respuesta a tres preguntas: por qué es valioso, exponiendo el propietario del producto el objetivo final del sprint; qué se 
 puede hacer, aquí los desarrolladores son quienes determinan la pila del producto y en caso de dudas en alguno de los requisitos se puede hablar y 
