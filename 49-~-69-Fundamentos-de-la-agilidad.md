@@ -21,6 +21,7 @@ Principios:
 * Cadencia y sincronización global.
 * Personas sobre procesos.
 
+
 Valores:
 * Asertividad.
 * Valoración del talento.
@@ -28,6 +29,7 @@ Valores:
 * Confianza.
 * Estructura des jerarquizada.
 * Propósito común.
+
 
 
 **Desarrolladores**
@@ -56,6 +58,7 @@ Es una herramienta de comunicación interna
 **Incremento**
 
 La presentación de una parte del producto terminada
+
 
 **Eventos**
 
